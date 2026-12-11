@@ -5,7 +5,7 @@
 - Four files contain two IDs each, accounting for the difference between 35 files and 39 IDs: dol_fibonacci.json (2), newyork_killzone.json (2), snd_turtlesoup.json (2), st_model.json (2).
 - Roles: entry models **30**, modifiers **2**, frameworks **5**, target tools **2**.
 - Tiers: A **1**, B **32**, C **6**; v1 included **33**, excluded **6**.
-- Resolved timeframe runs: **504**; excluded tier-C runs **167**; not-applicable runs **28**.
+- Resolved timeframe runs: **504**; excluded tier-C runs **167**; not-applicable runs **17**.
 - Unresolved timeframe roles: hp_lp_conditions_filter.
 - Structured rules across all IDs: stops **21**, targets **19**. Entry-model native/default counts: stops **20/10**, targets **15/15**.
 

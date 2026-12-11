@@ -112,6 +112,18 @@ void SmcEngine::replayHistory(const vector<candlesticks::Candlestick>& candles,
     }
 }
 
+SmcView SmcEngine::view() const {
+    return SmcView{swings_.recentHighs(),
+                   swings_.recentLows(),
+                   fvgs_.active(),
+                   fvgs_.balancedRanges(),
+                   obs_.active(),
+                   liquidity_.equalLevels(),
+                   previousLevels_.currentPdh(),
+                   previousLevels_.currentPdl(),
+                   bias_};
+}
+
 SmcSnapshot SmcEngine::currentSnapshot() const {
     SmcSnapshot snapshot;
     snapshot.swingHighs = swings_.recentHighs();

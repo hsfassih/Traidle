@@ -28,6 +28,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "advanced_market_structure|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -35,6 +36,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "advanced_market_structure|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -42,6 +44,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "advanced_market_structure|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -49,6 +52,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "advanced_market_structure|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -56,6 +60,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "advanced_market_structure|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -63,6 +68,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "advanced_market_structure|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -70,6 +76,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "advanced_market_structure|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -77,6 +84,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "advanced_market_structure|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -84,6 +92,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "advanced_market_structure|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -91,6 +100,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "advanced_market_structure|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -98,6 +108,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "advanced_market_structure|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -105,6 +116,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "advanced_market_structure|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -112,6 +124,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "advanced_market_structure|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -119,6 +132,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "advanced_market_structure|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -126,6 +140,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "advanced_market_structure|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -180,6 +195,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "amd_power_of_3|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -187,6 +203,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "amd_power_of_3|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -194,6 +211,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "amd_power_of_3|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -201,6 +219,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "amd_power_of_3|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -208,69 +227,79 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "amd_power_of_3|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "1h",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "amd_power_of_3|4h|1h|1h",
           "setup_tf": "1h",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "2h",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 2h)",
+          "run_key": "amd_power_of_3|4h|2h|2h",
           "setup_tf": "2h",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "4h",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "run_key": "amd_power_of_3|1d|4h|4h",
           "setup_tf": "4h",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "6h",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 6h)",
+          "run_key": "amd_power_of_3|1d|6h|6h",
           "setup_tf": "6h",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "8h",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 8h)",
+          "run_key": "amd_power_of_3|1d|8h|8h",
           "setup_tf": "8h",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "12h",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 12h)",
+          "run_key": "amd_power_of_3|1d|12h|12h",
           "setup_tf": "12h",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1w",
           "entry_tf": "1d",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1w)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "run_key": "amd_power_of_3|1w|1d|1d",
           "setup_tf": "1d",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1w",
           "entry_tf": "3d",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1w)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 3d)",
+          "run_key": "amd_power_of_3|1w|3d|3d",
           "setup_tf": "3d",
           "status": "not_applicable"
         },
         {
           "bias_tf": "1mo",
           "entry_tf": "1w",
-          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1mo)",
+          "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1w)",
+          "run_key": "amd_power_of_3|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "not_applicable"
         },
@@ -278,6 +307,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": "custom signal london_open_price is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1mo)",
+          "run_key": "amd_power_of_3|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "not_applicable"
         }
@@ -340,6 +370,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "bias_independent|1h|1h|1m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -347,6 +378,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "bias_independent|1h|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         }
@@ -397,6 +429,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|4h|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -404,6 +437,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|4h|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -411,6 +445,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -418,6 +453,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|4h|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -425,6 +461,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|4h|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -432,6 +469,7 @@
           "bias_tf": "4h",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "breaker_block_setup|4h|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -439,6 +477,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1d|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -446,6 +485,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1d|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -453,6 +493,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|1d|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -460,6 +501,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1d|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -467,6 +509,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|1d|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -474,6 +517,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "breaker_block_setup|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -481,6 +525,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1w|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -488,6 +533,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1w|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -495,6 +541,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|1w|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -502,6 +549,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1w|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -509,6 +557,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|1w|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -516,6 +565,7 @@
           "bias_tf": "1w",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "breaker_block_setup|1w|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -523,6 +573,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1mo|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -530,6 +581,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1mo|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -537,6 +589,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|1mo|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -544,6 +597,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "breaker_block_setup|1mo|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -551,6 +605,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "breaker_block_setup|1mo|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -558,6 +613,7 @@
           "bias_tf": "1mo",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "breaker_block_setup|1mo|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         }
@@ -612,6 +668,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "daily_bias_via_fvg_reading|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         }
@@ -675,6 +732,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "daily_profiles|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -682,6 +740,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "daily_profiles|4h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -689,6 +748,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "daily_profiles|1d|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         }
@@ -750,6 +810,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "dealing_range_reversal|1d|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         }
@@ -804,6 +865,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "external_internal|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -811,6 +873,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "external_internal|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -818,6 +881,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "external_internal|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -825,6 +889,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "external_internal|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -832,6 +897,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "external_internal|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -839,6 +905,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "external_internal|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -846,6 +913,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "external_internal|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -853,6 +921,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "external_internal|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -860,6 +929,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "external_internal|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -867,6 +937,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "external_internal|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -874,6 +945,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "external_internal|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -881,6 +953,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "external_internal|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -888,6 +961,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "external_internal|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -895,6 +969,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "external_internal|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -902,6 +977,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "external_internal|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -954,6 +1030,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "flod_llod|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -961,6 +1038,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "flod_llod|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -968,6 +1046,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "flod_llod|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -975,6 +1054,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "flod_llod|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -982,6 +1062,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "flod_llod|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -989,6 +1070,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "flod_llod|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -996,6 +1078,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "flod_llod|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -1003,6 +1086,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "flod_llod|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1010,6 +1094,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "flod_llod|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -1017,6 +1102,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "flod_llod|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -1024,6 +1110,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "flod_llod|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -1031,6 +1118,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "flod_llod|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1038,6 +1126,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "flod_llod|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -1045,6 +1134,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "flod_llod|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -1052,6 +1142,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "flod_llod|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -1102,6 +1193,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -1109,6 +1201,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -1116,6 +1209,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -1123,6 +1217,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1130,6 +1225,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -1137,6 +1233,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1144,6 +1241,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -1151,6 +1249,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1158,6 +1257,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -1165,6 +1265,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -1172,6 +1273,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -1179,6 +1281,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1186,6 +1289,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -1193,6 +1297,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -1200,6 +1305,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "gap_and_imbalance_overlap_confluence|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -1312,6 +1418,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "htf_boundary_scalping|1d|15m|1m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1319,6 +1426,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "htf_boundary_scalping|1d|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1326,6 +1434,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "htf_boundary_scalping|1d|1h|1m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1333,6 +1442,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "htf_boundary_scalping|1d|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         }
@@ -1397,30 +1507,34 @@
         {
           "bias_tf": "4h",
           "entry_tf": "1m",
-          "reason": "custom signal objective_reached is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "indices_session_sequence|4h|5m|1m",
           "setup_tf": "5m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "1m",
-          "reason": "custom signal objective_reached is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "indices_session_sequence|4h|15m|1m",
           "setup_tf": "15m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "1m",
-          "reason": "custom signal objective_reached is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": null,
+          "run_key": "indices_session_sequence|1d|5m|1m",
           "setup_tf": "5m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "1m",
-          "reason": "custom signal objective_reached is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": null,
+          "run_key": "indices_session_sequence|1d|15m|1m",
           "setup_tf": "15m",
-          "status": "not_applicable"
+          "status": "applicable"
         }
       ],
       "role": "entry_model",
@@ -1481,6 +1595,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "judas_swing_reversal|4h|15m|1m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1488,6 +1603,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "judas_swing_reversal|4h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1495,6 +1611,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "judas_swing_reversal|1d|15m|1m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1502,6 +1619,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "judas_swing_reversal|1d|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         }
@@ -1562,6 +1680,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -1569,6 +1688,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -1576,6 +1696,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -1583,6 +1704,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1590,6 +1712,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -1597,6 +1720,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1604,6 +1728,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -1611,6 +1736,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1618,6 +1744,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -1625,6 +1752,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -1632,6 +1760,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -1639,6 +1768,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1646,6 +1776,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -1653,6 +1784,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -1660,6 +1792,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "liquidity_sweep_and_target|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -1719,6 +1852,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "london_killzone|4h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         }
@@ -1785,6 +1919,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1792,6 +1927,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1799,6 +1935,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1h|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1806,6 +1943,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1h|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1813,6 +1951,7 @@
           "bias_tf": "1h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1820,6 +1959,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1d|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1827,6 +1967,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1d|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1834,6 +1975,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1d|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1841,6 +1983,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1d|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1848,6 +1991,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1d|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1855,6 +1999,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1d|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1862,6 +2007,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1d|4h|15m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1869,6 +2015,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1d|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1876,6 +2023,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1d|1d|5m",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1883,6 +2031,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1d|1d|15m",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1890,6 +2039,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1d|1d|1h",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1897,6 +2047,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1w|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1904,6 +2055,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1w|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1911,6 +2063,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1w|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1918,6 +2071,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1w|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1925,6 +2079,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1w|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1932,6 +2087,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1w|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1939,6 +2095,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1w|4h|15m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1946,6 +2103,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1w|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -1953,6 +2111,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1w|1d|5m",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1960,6 +2119,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1w|1d|15m",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1967,6 +2127,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1w|1d|1h",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -1974,6 +2135,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1981,6 +2143,7 @@
           "bias_tf": "1mo",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -1988,6 +2151,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -1995,6 +2159,7 @@
           "bias_tf": "1mo",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -2002,6 +2167,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1mo|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -2009,6 +2175,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|4h|5m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -2016,6 +2183,7 @@
           "bias_tf": "1mo",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|4h|15m",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -2023,6 +2191,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1mo|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -2030,6 +2199,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|1d|5m",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -2037,6 +2207,7 @@
           "bias_tf": "1mo",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "m3_secrets|1mo|1d|15m",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -2044,6 +2215,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "m3_secrets|1mo|1d|1h",
           "setup_tf": "1d",
           "status": "applicable"
         }
@@ -2102,6 +2274,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "market_structure_secrets|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -2109,6 +2282,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "market_structure_secrets|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -2116,6 +2290,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "market_structure_secrets|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -2123,6 +2298,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "market_structure_secrets|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -2130,6 +2306,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "market_structure_secrets|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -2137,6 +2314,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "market_structure_secrets|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -2144,6 +2322,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "market_structure_secrets|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -2151,6 +2330,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "market_structure_secrets|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -2158,6 +2338,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "market_structure_secrets|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -2165,6 +2346,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "market_structure_secrets|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -2172,6 +2354,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "market_structure_secrets|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -2179,6 +2362,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "market_structure_secrets|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -2186,6 +2370,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "market_structure_secrets|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -2193,6 +2378,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "market_structure_secrets|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -2200,6 +2386,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "market_structure_secrets|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -2260,6 +2447,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -2267,6 +2455,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -2274,6 +2463,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -2281,6 +2471,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2288,6 +2479,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2295,6 +2487,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2302,6 +2495,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2309,6 +2503,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2316,6 +2511,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2323,6 +2519,7 @@
           "bias_tf": "4h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2330,6 +2527,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2337,6 +2535,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2344,6 +2543,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2351,6 +2551,7 @@
           "bias_tf": "4h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2358,6 +2559,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|4h|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2365,6 +2567,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -2372,6 +2575,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -2379,6 +2583,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -2386,6 +2591,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2393,6 +2599,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2400,6 +2607,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2407,6 +2615,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2414,6 +2623,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2421,6 +2631,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2428,6 +2639,7 @@
           "bias_tf": "1d",
           "entry_tf": "30m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2435,6 +2647,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2442,6 +2655,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2449,6 +2663,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2456,6 +2671,7 @@
           "bias_tf": "1d",
           "entry_tf": "30m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2463,6 +2679,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1d|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2470,6 +2687,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -2477,6 +2695,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -2484,6 +2703,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -2491,6 +2711,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2498,6 +2719,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2505,6 +2727,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -2512,6 +2735,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2519,6 +2743,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2526,6 +2751,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2533,6 +2759,7 @@
           "bias_tf": "1w",
           "entry_tf": "30m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -2540,6 +2767,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2547,6 +2775,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2554,6 +2783,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2561,6 +2791,7 @@
           "bias_tf": "1w",
           "entry_tf": "30m",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -2568,6 +2799,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": "non-computable dependency: measured_swing_projection",
+          "run_key": "measured_swing_projections|1w|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         }
@@ -2620,6 +2852,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "mitigation_block_setup|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -2627,6 +2860,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "mitigation_block_setup|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -2634,6 +2868,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "mitigation_block_setup|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -2641,6 +2876,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "mitigation_block_setup|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -2648,6 +2884,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "mitigation_block_setup|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -2655,6 +2892,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "mitigation_block_setup|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -2662,6 +2900,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "mitigation_block_setup|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -2669,6 +2908,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "mitigation_block_setup|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -2676,6 +2916,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "mitigation_block_setup|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -2683,6 +2924,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "mitigation_block_setup|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -2690,6 +2932,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "mitigation_block_setup|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -2697,6 +2940,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "mitigation_block_setup|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -2704,6 +2948,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "mitigation_block_setup|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -2711,6 +2956,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "mitigation_block_setup|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -2718,6 +2964,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "mitigation_block_setup|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -2776,6 +3023,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "new_york_retracement|1h|15m|1m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -2783,27 +3031,31 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "new_york_retracement|1h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "1m",
-          "reason": "custom signal london_taps_htf_poi_and_displaces is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "new_york_retracement|4h|15m|1m",
           "setup_tf": "15m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "5m",
-          "reason": "custom signal london_taps_htf_poi_and_displaces is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "new_york_retracement|4h|15m|5m",
           "setup_tf": "15m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "kill_zone is meaningless on 1d under the data contract",
+          "run_key": "new_york_retracement|1d|15m|1m",
           "setup_tf": "15m",
           "status": "not_applicable"
         },
@@ -2811,6 +3063,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "kill_zone is meaningless on 1d under the data contract",
+          "run_key": "new_york_retracement|1d|15m|5m",
           "setup_tf": "15m",
           "status": "not_applicable"
         },
@@ -2818,6 +3071,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1m",
           "reason": "kill_zone is meaningless on 1mo under the data contract",
+          "run_key": "new_york_retracement|1mo|15m|1m",
           "setup_tf": "15m",
           "status": "not_applicable"
         },
@@ -2825,6 +3079,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": "kill_zone is meaningless on 1mo under the data contract",
+          "run_key": "new_york_retracement|1mo|15m|5m",
           "setup_tf": "15m",
           "status": "not_applicable"
         }
@@ -2887,6 +3142,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "new_york_reversal|1h|15m|1m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -2894,27 +3150,31 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "new_york_reversal|1h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "1m",
-          "reason": "custom signal london_missed_htf_poi is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "new_york_reversal|4h|15m|1m",
           "setup_tf": "15m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "4h",
           "entry_tf": "5m",
-          "reason": "custom signal london_missed_htf_poi is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 4h)",
+          "reason": null,
+          "run_key": "new_york_reversal|4h|15m|5m",
           "setup_tf": "15m",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "kill_zone is meaningless on 1d under the data contract",
+          "run_key": "new_york_reversal|1d|15m|1m",
           "setup_tf": "15m",
           "status": "not_applicable"
         },
@@ -2922,6 +3182,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "kill_zone is meaningless on 1d under the data contract",
+          "run_key": "new_york_reversal|1d|15m|5m",
           "setup_tf": "15m",
           "status": "not_applicable"
         },
@@ -2929,6 +3190,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1m",
           "reason": "kill_zone is meaningless on 1mo under the data contract",
+          "run_key": "new_york_reversal|1mo|15m|1m",
           "setup_tf": "15m",
           "status": "not_applicable"
         },
@@ -2936,6 +3198,7 @@
           "bias_tf": "1mo",
           "entry_tf": "5m",
           "reason": "kill_zone is meaningless on 1mo under the data contract",
+          "run_key": "new_york_reversal|1mo|15m|5m",
           "setup_tf": "15m",
           "status": "not_applicable"
         }
@@ -2990,6 +3253,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "order_block_mitigation|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -2997,6 +3261,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "order_block_mitigation|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -3004,6 +3269,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "order_block_mitigation|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -3011,6 +3277,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "order_block_mitigation|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -3018,6 +3285,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "order_block_mitigation|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -3025,6 +3293,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "order_block_mitigation|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -3032,6 +3301,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "order_block_mitigation|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -3039,6 +3309,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "order_block_mitigation|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -3046,6 +3317,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "order_block_mitigation|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -3053,6 +3325,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "order_block_mitigation|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -3060,6 +3333,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "order_block_mitigation|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -3067,6 +3341,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "order_block_mitigation|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -3074,6 +3349,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "order_block_mitigation|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -3081,6 +3357,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "order_block_mitigation|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -3088,6 +3365,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "order_block_mitigation|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -3142,6 +3420,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "overlapping_pd_array_entry|1h|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -3149,6 +3428,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "overlapping_pd_array_entry|1h|5m|1m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -3156,6 +3436,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "overlapping_pd_array_entry|1h|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -3163,6 +3444,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "overlapping_pd_array_entry|1d|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -3170,6 +3452,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "overlapping_pd_array_entry|1d|5m|1m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -3177,6 +3460,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "overlapping_pd_array_entry|1d|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         }
@@ -3232,6 +3516,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "reclaimed_order_block_overlap|4h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         }
@@ -3284,6 +3569,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "rejection_block_reversal|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -3291,6 +3577,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "rejection_block_reversal|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -3298,6 +3585,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "rejection_block_reversal|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -3305,6 +3593,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "rejection_block_reversal|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -3312,6 +3601,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "rejection_block_reversal|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -3319,6 +3609,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "rejection_block_reversal|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -3326,6 +3617,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "rejection_block_reversal|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -3333,6 +3625,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "rejection_block_reversal|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -3340,6 +3633,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "rejection_block_reversal|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -3347,6 +3641,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "rejection_block_reversal|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -3354,6 +3649,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "rejection_block_reversal|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -3361,6 +3657,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "rejection_block_reversal|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -3368,6 +3665,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "rejection_block_reversal|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -3375,6 +3673,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "rejection_block_reversal|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -3382,6 +3681,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "rejection_block_reversal|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -3437,6 +3737,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -3444,6 +3745,7 @@
           "bias_tf": "1d",
           "entry_tf": "3m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|3m|3m",
           "setup_tf": "3m",
           "status": "excluded"
         },
@@ -3451,6 +3753,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -3458,6 +3761,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -3465,6 +3769,7 @@
           "bias_tf": "1d",
           "entry_tf": "30m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -3472,6 +3777,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -3479,6 +3785,7 @@
           "bias_tf": "1d",
           "entry_tf": "2h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|2h|2h",
           "setup_tf": "2h",
           "status": "excluded"
         },
@@ -3486,6 +3793,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|4h|4h",
           "setup_tf": "4h",
           "status": "excluded"
         },
@@ -3493,6 +3801,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|6h|6h",
           "setup_tf": "6h",
           "status": "excluded"
         },
@@ -3500,6 +3809,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|8h|8h",
           "setup_tf": "8h",
           "status": "excluded"
         },
@@ -3507,6 +3817,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|12h|12h",
           "setup_tf": "12h",
           "status": "excluded"
         },
@@ -3514,6 +3825,7 @@
           "bias_tf": "1d",
           "entry_tf": "1d",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1d|1d|1d",
           "setup_tf": "1d",
           "status": "excluded"
         },
@@ -3521,6 +3833,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -3528,6 +3841,7 @@
           "bias_tf": "1w",
           "entry_tf": "3m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|3m|3m",
           "setup_tf": "3m",
           "status": "excluded"
         },
@@ -3535,6 +3849,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -3542,6 +3857,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -3549,6 +3865,7 @@
           "bias_tf": "1w",
           "entry_tf": "30m",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -3556,6 +3873,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -3563,6 +3881,7 @@
           "bias_tf": "1w",
           "entry_tf": "2h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|2h|2h",
           "setup_tf": "2h",
           "status": "excluded"
         },
@@ -3570,6 +3889,7 @@
           "bias_tf": "1w",
           "entry_tf": "4h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|4h|4h",
           "setup_tf": "4h",
           "status": "excluded"
         },
@@ -3577,6 +3897,7 @@
           "bias_tf": "1w",
           "entry_tf": "6h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|6h|6h",
           "setup_tf": "6h",
           "status": "excluded"
         },
@@ -3584,6 +3905,7 @@
           "bias_tf": "1w",
           "entry_tf": "8h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|8h|8h",
           "setup_tf": "8h",
           "status": "excluded"
         },
@@ -3591,6 +3913,7 @@
           "bias_tf": "1w",
           "entry_tf": "12h",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|12h|12h",
           "setup_tf": "12h",
           "status": "excluded"
         },
@@ -3598,6 +3921,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|1d|1d",
           "setup_tf": "1d",
           "status": "excluded"
         },
@@ -3605,6 +3929,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|3d|3d",
           "setup_tf": "3d",
           "status": "excluded"
         },
@@ -3612,6 +3937,7 @@
           "bias_tf": "1w",
           "entry_tf": "1w",
           "reason": "external market dependency; non-computable dependency: decoupled_market, relatively_stronger_pair",
+          "run_key": "relative_strength_filtering|1w|1w|1w",
           "setup_tf": "1w",
           "status": "excluded"
         }
@@ -3672,6 +3998,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "seek_and_destroy_turtle_soup|1d|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         }
@@ -3734,6 +4061,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "seek_n_destroy|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -3741,6 +4069,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "seek_n_destroy|1d|1d|4h",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -3748,6 +4077,7 @@
           "bias_tf": "1d",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "seek_n_destroy|1d|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         }
@@ -3803,6 +4133,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|5m|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -3810,6 +4141,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|5m|3m|3m",
           "setup_tf": "3m",
           "status": "excluded"
         },
@@ -3817,6 +4149,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|15m|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -3824,6 +4157,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1h|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -3831,6 +4165,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1h|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -3838,6 +4173,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|4h|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -3845,6 +4181,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|4h|2h|2h",
           "setup_tf": "2h",
           "status": "excluded"
         },
@@ -3852,6 +4189,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1d|4h|4h",
           "setup_tf": "4h",
           "status": "excluded"
         },
@@ -3859,6 +4197,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1d|6h|6h",
           "setup_tf": "6h",
           "status": "excluded"
         },
@@ -3866,6 +4205,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1d|8h|8h",
           "setup_tf": "8h",
           "status": "excluded"
         },
@@ -3873,6 +4213,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1d|12h|12h",
           "setup_tf": "12h",
           "status": "excluded"
         },
@@ -3880,6 +4221,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1w|1d|1d",
           "setup_tf": "1d",
           "status": "excluded"
         },
@@ -3887,6 +4229,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1w|3d|3d",
           "setup_tf": "3d",
           "status": "excluded"
         },
@@ -3894,6 +4237,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "excluded"
         },
@@ -3901,6 +4245,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": "external market dependency",
+          "run_key": "smt_divergence_confirmation|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "excluded"
         }
@@ -3957,6 +4302,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "st_model_advanced|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -3964,6 +4310,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "st_model_advanced|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -3971,6 +4318,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "st_model_advanced|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -3978,6 +4326,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "st_model_advanced|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -3985,6 +4334,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "st_model_advanced|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -3992,6 +4342,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "st_model_advanced|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -3999,6 +4350,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "st_model_advanced|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -4006,6 +4358,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "st_model_advanced|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -4013,6 +4366,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "st_model_advanced|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -4020,6 +4374,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "st_model_advanced|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -4027,6 +4382,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "st_model_advanced|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -4034,6 +4390,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "st_model_advanced|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -4041,6 +4398,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "st_model_advanced|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -4048,6 +4406,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "st_model_advanced|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -4055,6 +4414,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "st_model_advanced|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -4116,6 +4476,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "st_model_standard|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -4123,6 +4484,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "st_model_standard|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -4130,6 +4492,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "st_model_standard|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -4137,6 +4500,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "st_model_standard|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -4144,6 +4508,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "st_model_standard|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -4151,6 +4516,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "st_model_standard|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -4158,6 +4524,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "st_model_standard|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -4165,6 +4532,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "st_model_standard|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -4172,6 +4540,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "st_model_standard|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -4179,6 +4548,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "st_model_standard|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -4186,6 +4556,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "st_model_standard|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -4193,6 +4564,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "st_model_standard|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -4200,6 +4572,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "st_model_standard|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -4207,6 +4580,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "st_model_standard|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -4214,6 +4588,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "st_model_standard|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -4272,6 +4647,7 @@
           "bias_tf": "15m",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|15m|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -4279,6 +4655,7 @@
           "bias_tf": "15m",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|15m|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4286,6 +4663,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|15m|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4293,6 +4671,7 @@
           "bias_tf": "15m",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|15m|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4300,6 +4679,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|15m|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4307,6 +4687,7 @@
           "bias_tf": "15m",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|15m|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4314,6 +4695,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -4321,6 +4703,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4328,6 +4711,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4335,6 +4719,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4342,6 +4727,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4349,6 +4735,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4356,6 +4743,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4363,6 +4751,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4370,6 +4759,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4377,6 +4767,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4384,6 +4775,7 @@
           "bias_tf": "1h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4391,6 +4783,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4398,6 +4791,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4405,6 +4799,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4412,6 +4807,7 @@
           "bias_tf": "1h",
           "entry_tf": "1h",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1h|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4419,6 +4815,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -4426,6 +4823,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4433,6 +4831,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4440,6 +4839,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4447,6 +4847,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4454,6 +4855,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4461,6 +4863,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4468,6 +4871,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4475,6 +4879,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4482,6 +4887,7 @@
           "bias_tf": "4h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4489,6 +4895,7 @@
           "bias_tf": "4h",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4496,6 +4903,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4503,6 +4911,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4510,6 +4919,7 @@
           "bias_tf": "4h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4517,6 +4927,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|4h|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4524,6 +4935,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -4531,6 +4943,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4538,6 +4951,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4545,6 +4959,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4552,6 +4967,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4559,6 +4975,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4566,6 +4983,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4573,6 +4991,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4580,6 +4999,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4587,6 +5007,7 @@
           "bias_tf": "1d",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4594,6 +5015,7 @@
           "bias_tf": "1d",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4601,6 +5023,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4608,6 +5031,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4615,6 +5039,7 @@
           "bias_tf": "1d",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4622,6 +5047,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1d|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4629,6 +5055,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -4636,6 +5063,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|5m|1m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4643,6 +5071,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4650,6 +5079,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|15m|1m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4657,6 +5087,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|15m|5m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4664,6 +5095,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4671,6 +5103,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|30m|1m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4678,6 +5111,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|30m|5m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4685,6 +5119,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|30m|15m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4692,6 +5127,7 @@
           "bias_tf": "1w",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4699,6 +5135,7 @@
           "bias_tf": "1w",
           "entry_tf": "1m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|1h|1m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4706,6 +5143,7 @@
           "bias_tf": "1w",
           "entry_tf": "5m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|1h|5m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4713,6 +5151,7 @@
           "bias_tf": "1w",
           "entry_tf": "15m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|1h|15m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4720,6 +5159,7 @@
           "bias_tf": "1w",
           "entry_tf": "30m",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|1h|30m",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4727,6 +5167,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": "non-computable dependency: standard_deviations",
+          "run_key": "standard_deviations_indices|1w|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         }
@@ -4790,6 +5231,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|5m|1m|1m",
           "setup_tf": "1m",
           "status": "excluded"
         },
@@ -4797,6 +5239,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|5m|3m|3m",
           "setup_tf": "3m",
           "status": "excluded"
         },
@@ -4804,6 +5247,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|15m|5m|5m",
           "setup_tf": "5m",
           "status": "excluded"
         },
@@ -4811,6 +5255,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1h|15m|15m",
           "setup_tf": "15m",
           "status": "excluded"
         },
@@ -4818,6 +5263,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1h|30m|30m",
           "setup_tf": "30m",
           "status": "excluded"
         },
@@ -4825,6 +5271,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|4h|1h|1h",
           "setup_tf": "1h",
           "status": "excluded"
         },
@@ -4832,6 +5279,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|4h|2h|2h",
           "setup_tf": "2h",
           "status": "excluded"
         },
@@ -4839,6 +5287,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1d|4h|4h",
           "setup_tf": "4h",
           "status": "excluded"
         },
@@ -4846,6 +5295,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1d|6h|6h",
           "setup_tf": "6h",
           "status": "excluded"
         },
@@ -4853,6 +5303,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1d|8h|8h",
           "setup_tf": "8h",
           "status": "excluded"
         },
@@ -4860,6 +5311,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1d|12h|12h",
           "setup_tf": "12h",
           "status": "excluded"
         },
@@ -4867,6 +5319,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1w|1d|1d",
           "setup_tf": "1d",
           "status": "excluded"
         },
@@ -4874,6 +5327,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1w|3d|3d",
           "setup_tf": "3d",
           "status": "excluded"
         },
@@ -4881,6 +5335,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "excluded"
         },
@@ -4888,6 +5343,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": "non-computable dependency: obvious_draw_on_liquidity",
+          "run_key": "sweep_or_run|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "excluded"
         }
@@ -4950,6 +5406,7 @@
           "bias_tf": "5m",
           "entry_tf": "1m",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|5m|1m|1m",
           "setup_tf": "1m",
           "status": "applicable"
         },
@@ -4957,6 +5414,7 @@
           "bias_tf": "5m",
           "entry_tf": "3m",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|5m|3m|3m",
           "setup_tf": "3m",
           "status": "applicable"
         },
@@ -4964,6 +5422,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -4971,6 +5430,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -4978,6 +5438,7 @@
           "bias_tf": "1h",
           "entry_tf": "30m",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1h|30m|30m",
           "setup_tf": "30m",
           "status": "applicable"
         },
@@ -4985,6 +5446,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -4992,6 +5454,7 @@
           "bias_tf": "4h",
           "entry_tf": "2h",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|4h|2h|2h",
           "setup_tf": "2h",
           "status": "applicable"
         },
@@ -4999,6 +5462,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -5006,6 +5470,7 @@
           "bias_tf": "1d",
           "entry_tf": "6h",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1d|6h|6h",
           "setup_tf": "6h",
           "status": "applicable"
         },
@@ -5013,6 +5478,7 @@
           "bias_tf": "1d",
           "entry_tf": "8h",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1d|8h|8h",
           "setup_tf": "8h",
           "status": "applicable"
         },
@@ -5020,6 +5486,7 @@
           "bias_tf": "1d",
           "entry_tf": "12h",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1d|12h|12h",
           "setup_tf": "12h",
           "status": "applicable"
         },
@@ -5027,6 +5494,7 @@
           "bias_tf": "1w",
           "entry_tf": "1d",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1w|1d|1d",
           "setup_tf": "1d",
           "status": "applicable"
         },
@@ -5034,6 +5502,7 @@
           "bias_tf": "1w",
           "entry_tf": "3d",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1w|3d|3d",
           "setup_tf": "3d",
           "status": "applicable"
         },
@@ -5041,6 +5510,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1w",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1mo|1w|1w",
           "setup_tf": "1w",
           "status": "applicable"
         },
@@ -5048,6 +5518,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1mo",
           "reason": null,
+          "run_key": "swing_rate_silver_bullet|1mo|1mo|1mo",
           "setup_tf": "1mo",
           "status": "applicable"
         }
@@ -5102,6 +5573,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1d|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5109,6 +5581,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1d|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -5116,6 +5589,7 @@
           "bias_tf": "1d",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1d|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -5123,6 +5597,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1w|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5130,6 +5605,7 @@
           "bias_tf": "1w",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1w|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -5137,6 +5613,7 @@
           "bias_tf": "1w",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1w|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -5144,6 +5621,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1mo|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5151,6 +5629,7 @@
           "bias_tf": "1mo",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1mo|4h|1h",
           "setup_tf": "4h",
           "status": "applicable"
         },
@@ -5158,6 +5637,7 @@
           "bias_tf": "1mo",
           "entry_tf": "4h",
           "reason": null,
+          "run_key": "swing_trading_lost_art|1mo|4h|4h",
           "setup_tf": "4h",
           "status": "applicable"
         }
@@ -5208,6 +5688,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|15m|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -5215,6 +5696,7 @@
           "bias_tf": "15m",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|15m|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5222,6 +5704,7 @@
           "bias_tf": "15m",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|15m|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5229,6 +5712,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|1h|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -5236,6 +5720,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|1h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5243,6 +5728,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|1h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5250,6 +5736,7 @@
           "bias_tf": "1h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|1h|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5257,6 +5744,7 @@
           "bias_tf": "1h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|1h|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5264,6 +5752,7 @@
           "bias_tf": "1h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swings_hl|1h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5271,6 +5760,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|4h|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -5278,6 +5768,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|4h|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5285,6 +5776,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|4h|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5292,6 +5784,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|4h|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5299,6 +5792,7 @@
           "bias_tf": "4h",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|4h|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5306,6 +5800,7 @@
           "bias_tf": "4h",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swings_hl|4h|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5313,6 +5808,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|1d|5m|5m",
           "setup_tf": "5m",
           "status": "applicable"
         },
@@ -5320,6 +5816,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|1d|15m|5m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5327,6 +5824,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|1d|15m|15m",
           "setup_tf": "15m",
           "status": "applicable"
         },
@@ -5334,6 +5832,7 @@
           "bias_tf": "1d",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "swings_hl|1d|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5341,6 +5840,7 @@
           "bias_tf": "1d",
           "entry_tf": "15m",
           "reason": null,
+          "run_key": "swings_hl|1d|1h|15m",
           "setup_tf": "1h",
           "status": "applicable"
         },
@@ -5348,6 +5848,7 @@
           "bias_tf": "1d",
           "entry_tf": "1h",
           "reason": null,
+          "run_key": "swings_hl|1d|1h|1h",
           "setup_tf": "1h",
           "status": "applicable"
         }
@@ -5400,6 +5901,7 @@
           "bias_tf": "4h",
           "entry_tf": "5m",
           "reason": null,
+          "run_key": "trending_turtle_soup_strength|4h|1h|5m",
           "setup_tf": "1h",
           "status": "applicable"
         }
@@ -5456,16 +5958,18 @@
         {
           "bias_tf": "1d",
           "entry_tf": "15m",
-          "reason": "custom signal weekly_open is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": null,
+          "run_key": "weekly_profiles_tgif|1d|4h|15m",
           "setup_tf": "4h",
-          "status": "not_applicable"
+          "status": "applicable"
         },
         {
           "bias_tf": "1d",
           "entry_tf": "1h",
-          "reason": "custom signal weekly_open is valid only on 1m, 3m, 5m, 15m, 30m, 1h (resolved 1d)",
+          "reason": null,
+          "run_key": "weekly_profiles_tgif|1d|4h|1h",
           "setup_tf": "4h",
-          "status": "not_applicable"
+          "status": "applicable"
         }
       ],
       "role": "framework",

@@ -28,3 +28,15 @@ The source tree is organized into `src/binance`, `src/capital`, and `src/utils`.
 - Add reconnection/backoff handling for production use.
 - Consider configurable CA bundle discovery instead of the current fixed path.
 - Expand to strategy integration only after market-data behavior is stable.
+
+## Backtest Phase 1
+
+The standalone C++ replay infrastructure is implemented under `tools/backtest`
+and replays the real `IndicatorEngine` and `SmcEngine` in close-time order.
+The callback/as-of API is ready for later evaluator work; strategy evaluation,
+trade simulation, ledger output, and statistics remain out of scope.
+
+The spec is version 1.1.0, the strategy manifest was regenerated with
+evaluation-time applicability and `run_key`, and the A2 N/A total moved from
+28 to 17. See `docs/backtest_phase1_notes.md` for the per-strategy table,
+validation results, deviations, and unresolved questions.

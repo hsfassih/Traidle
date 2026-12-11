@@ -1,6 +1,6 @@
 # Strategy Backtesting Specification
 
-Version 1.0.0. This is the Phase 0 specification; it does not implement a
+Version 1.1.0. This is the Phase 0 specification; it does not implement a
 signal evaluator, simulator, or statistics engine.
 
 ## 1. Goal and architecture
@@ -38,8 +38,9 @@ The following decisions are fixed:
 
 1. **Same-candle tie:** if stop and target are both reachable in one candle,
    record a loss at `-1R`, with `exit_reason=tie_loss`.
-2. **Overlap:** only one active position per `(strategy, symbol, entry_tf)`,
-   regardless of direction. Log a signal while that slot is occupied as
+2. **Overlap:** only one active position per `(run_key, symbol)`, regardless
+   of direction. `run_key` is
+   `strategy_id|bias_tf|setup_tf|entry_tf`. Log a signal while that slot is occupied as
    `skipped_overlap`; this preserves raw occurrence counts separately from
    taken trades. Pending orders reserve the slot until filled, expired, or
    cancelled, so they cannot create multiple positions later.
@@ -61,6 +62,9 @@ The following decisions are fixed:
    also uses Tier C for dependencies that are explicitly non-computable.
 7. **Engine constants:** inferred `K_*` defaults in `constants.json` remain
    unchanged for the first pass. Do not run parameter sweeps in v1.
+8. **Gap-through stop/beyond entry (PROPOSED):** when a stop/beyond entry
+   trigger is crossed by a gap at the candle open, fill at the worse of the
+   trigger price and the candle open.
 
 All proposed backtest parameters are in
 [`backtest_constants.json`](../strategies/catalog/backtest_constants.json).
@@ -83,6 +87,33 @@ interval; do not compare open times as if they were close times. At a shared
 close timestamp, update all engines for all newly closed candles first, then
 evaluate signals in stable timeframe and strategy-ID order. This avoids
 results that depend on thread scheduling.
+
+Derive candle close time as
+`closeTime = bucketEnd(spec, openTime) - 1 ms`, reusing
+`intervalFromBinance`, `bucketOpen`, and `bucketEnd` from
+`src/utils/candle_builder`; 1w and 1mo are calendar-based, not fixed-minute
+intervals.
+
+The label and file-name mappings come from
+`pipeline::englishNameForInterval` in `src/utils/pipeline_common.cpp`:
+
+| Catalog label | Binance interval | CSV filename |
+|---|---|---|
+| 1m | 1m | one_minute.csv |
+| 3m | 3m | three_minutes.csv |
+| 5m | 5m | five_minutes.csv |
+| 15m | 15m | fifteen_minutes.csv |
+| 30m | 30m | thirty_minutes.csv |
+| 1h | 1h | one_hour.csv |
+| 2h | 2h | two_hours.csv |
+| 4h | 4h | four_hours.csv |
+| 6h | 6h | six_hours.csv |
+| 8h | 8h | eight_hours.csv |
+| 12h | 12h | twelve_hours.csv |
+| 1d | 1d | one_day.csv |
+| 3d | 3d | three_days.csv |
+| 1w | 1w | one_week.csv |
+| 1mo | 1M | one_month.csv |
 
 Strategy steps follow their ordered `signals_required` sequence and its
 `max_candles_after_previous_step` rules. An optional step may be skipped.
@@ -122,6 +153,10 @@ are stop-market triggers at their resolved reference (including
 `buffer_atr`); `level` is a touch/limit order at its reference. For a trigger
 gapped through at the open, the provisional fill is the trigger price.
 These mappings are **UNVERIFIED** and listed as open questions in section 12.
+Under proposed decision 8, a stop/beyond entry trigger gapped through at the
+open fills at the worse of its trigger price and candle open (higher for a
+long, lower for a short). This remains proposed, not a fixed v1 execution
+rule.
 
 ### Stop and target
 
@@ -252,9 +287,10 @@ market-symbol file.
 
 | Name | Type | Meaning |
 |---|---|---|
-| `occurrence_id` | string | Deterministic identity for one strategy/direction/signal-time occurrence. |
+| `occurrence_id` | string | Deterministic identity including `run_key`, direction, and signal-time occurrence. |
 | `trade_id` | string/null | Deterministic occurrence-linked ID; null if no trade was taken. |
 | `run_id` | string | Run identifier. |
+| `run_key` | string | `strategy_id|bias_tf|setup_tf|entry_tf`, identifying one resolved strategy timeframe run. |
 | `market` | string | `binance` or `capital_com`. |
 | `symbol` | string | Provider symbol from the run input. |
 | `asset_class` | string | `crypto`, `forex`, `metals`, or `indices`; explicit input, not guessed from a ticker. |
@@ -489,7 +525,9 @@ non-computable and must not become an implicit live gate.
    especially `smt_divergence_confirmation` and
    `trending_turtle_soup_strength` (`stop`), and any strategy using `beyond`
    or `level`. Also confirm stop-before-entry handling when one candle spans
-   both levels.
+   both levels. **Decision 8 is PROPOSED:** a stop/beyond entry trigger
+   gapped through at the open fills at the worse of the trigger price and
+   candle open; confirm or reject this proposal.
 2. **Tier and external tags:** the lint report has six Tier C rows, including
    non-computable projections/targets as well as external-symbol cases.
    Confirm that all lint Tier C entries remain excluded even when the reason
@@ -534,3 +572,7 @@ non-computable and must not become an implicit live gate.
     higher-timeframe bias alternatives and leaves setup/entry null without a
     resolution note. Define whether to log only its bias-context occurrence
     or which lower role should be paired with each bias timeframe.
+11. **`amd_power_of_3` monthly open (UNVERIFIED):** it depends on custom
+    signal `monthly_open`, whose `numeric_definition` is null. Options are to
+    record the occurrence as `unresolvable_ref` or exclude the strategy/run
+    until the reference is computable; do not invent a definition.

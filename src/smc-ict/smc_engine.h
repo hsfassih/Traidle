@@ -121,6 +121,18 @@ struct SmcSnapshot {
     Bias bias = Bias::Undetermined;
 };
 
+struct SmcView {
+    const deque<SwingPoint>& swingHighs;
+    const deque<SwingPoint>& swingLows;
+    const deque<FairValueGap>& fvgs;
+    const deque<BalancedPriceRange>& balancedRanges;
+    const deque<OrderBlock>& orderBlocks;
+    const deque<EqualLevel>& equalLevels;
+    optional<double> pdh;
+    optional<double> pdl;
+    Bias bias;
+};
+
 class SmcEngine {
 public:
     // Live path: call once per newly-CLOSED candle, in chronological
@@ -139,6 +151,7 @@ public:
     void replayHistory(const vector<candlesticks::Candlestick>& candles,
                        const vector<optional<double>>& atrPerCandle);
 
+    SmcView view() const;
     SmcSnapshot currentSnapshot() const;
     Bias currentBias() const { return bias_; }
 
